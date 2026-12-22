@@ -1,6 +1,6 @@
 
 // Welcome message
-console.log("Welcome to Anish's Portfolio!");
+console.log("Welcome to kavipriya's Portfolio!");
 
 // Simple scroll animation
 const sections = document.querySelectorAll("section");
